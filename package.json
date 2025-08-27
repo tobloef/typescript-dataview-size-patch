@@ -1,0 +1,15 @@
+{
+  "name": "typescript-dataview-size-patch",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "patchedDependencies": {
+    "typescript@5.9.2": "patches/typescript@5.9.2.patch"
+  }
+}
