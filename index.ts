@@ -6,6 +6,10 @@ const replacements: FileReplacement[] = [
         sectionPattern: /interface DataView<[\w\W]+declare var DataView:/,
         replacements: [
           {
+            pattern: /^/,
+            replacement: `type SizedDataView<ByteLength extends number> = DataView<ArrayBufferLike, ByteLength>;\n\n`,
+          },
+          {
             pattern: `interface DataView<TArrayBuffer extends ArrayBufferLike = ArrayBufferLike> {`,
             replacement: `interface DataView<TArrayBuffer extends ArrayBufferLike = ArrayBufferLike, ByteLength extends number = number> {`,
           },
